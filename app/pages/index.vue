@@ -155,7 +155,7 @@ const translations = {
   en: {
     hero: {
       title: 'Software Engineer',
-      location: 'Odense, Denmark',
+      location: 'Kolding, Denmark',
       bio: 'Backend and fullstack developer with production experience in Java, PHP, Python and TypeScript. Built real-world systems from IoT data platforms to AI chatbots, and delivered client-facing web solutions. Open to backend, fullstack, web developer and cloud roles across all of Denmark.',
       status: 'Available immediately',
       downloadCv: 'Download CV',
@@ -163,7 +163,7 @@ const translations = {
     },
     about: {
       label: 'About',
-      text: 'Newly graduated Software Engineer (BEng Software Technology, SDU, 2026) with 2 years of production experience. At VemcoGroup I built a multi-tenant IoT data platform, an AI chatbot with LangChain and production PHP/Laravel pipelines on AWS S3. I have also worked as a web developer and fullstack developer, building client-facing applications and UI solutions from scratch. I write backend-first, think end-to-end, and ship things that actually run in production. Curious enough to learn what is new, ambitious enough to do it right.',
+      text: 'Software Engineer currently doing a Software master\'s at SDU (BEng Software Technology, 2026) with 2 years of production experience. At VemcoGroup I built a multi-tenant IoT data platform, an AI chatbot with LangChain and production PHP/Laravel pipelines on AWS S3. I have also worked as a web developer and fullstack developer, building client-facing applications and UI solutions from scratch. I write backend-first, think end-to-end, and ship things that actually run in production. Curious enough to learn what is new, ambitious enough to do it right.',
     },
     experience: {
       label: 'Experience',
@@ -294,7 +294,7 @@ const translations = {
   da: {
     hero: {
       title: 'Softwareingeniør',
-      location: 'Odense, Danmark',
+      location: 'Kolding, Danmark',
       bio: 'Backend- og fullstack-udvikler med produktionserfaring i Java, PHP, Python og TypeScript. Har bygget systemer fra IoT-dataplatforme til AI-chatbots og leveret kundevendte webløsninger. Åben for backend-, fullstack-, web- og cloud-stillinger i hele Danmark.',
       status: 'Tilgængelig med det samme',
       downloadCv: 'Hent CV',
@@ -302,7 +302,7 @@ const translations = {
     },
     about: {
       label: 'Om',
-      text: 'Nyuddannet softwareingeniør (Diplomingeniør Software Teknologi, SDU, 2026) med 2 års produktionserfaring. Hos VemcoGroup byggede jeg en multi-tenant IoT-dataplatform, en AI-chatbot med LangChain og produktions-PHP/Laravel-pipelines på AWS S3. Jeg har også arbejdet som webudvikler og fullstack-udvikler og leveret kundeapplikationer og UI-løsninger fra bunden. Jeg skriver backend-first, tænker end-to-end og shipper ting der rent faktisk kører i produktion. Nysgerrig nok til at lære det nye, ambitiøs nok til at gøre det rigtigt.',
+      text: 'Softwareingeniør i gang med kandidaten i software på SDU (Diplomingeniør Software Teknologi, 2026) med 2 års produktionserfaring. Hos VemcoGroup byggede jeg en multi-tenant IoT-dataplatform, en AI-chatbot med LangChain og produktions-PHP/Laravel-pipelines på AWS S3. Jeg har også arbejdet som webudvikler og fullstack-udvikler og leveret kundeapplikationer og UI-løsninger fra bunden. Jeg skriver backend-first, tænker end-to-end og shipper ting der rent faktisk kører i produktion. Nysgerrig nok til at lære det nye, ambitiøs nok til at gøre det rigtigt.',
     },
     experience: {
       label: 'Erfaring',
