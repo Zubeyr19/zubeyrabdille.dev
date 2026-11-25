@@ -87,6 +87,7 @@
               <div class="tag-row">
                 <span v-for="tag in proj.tags" :key="tag" class="tag">{{ tag }}</span>
               </div>
+              <a v-if="proj.link" :href="proj.link" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
             </div>
           </div>
         </div>
@@ -233,7 +234,7 @@ const translations = {
     },
     projects: {
       label: 'Projects',
-      sub: 'Selected projects from internship and bachelor thesis.',
+      sub: 'Selected work and personal projects.',
       items: [
         {
           type: 'BACHELOR THESIS · BACKEND',
@@ -262,6 +263,30 @@ const translations = {
           title: 'Rust Web Crawler',
           desc: 'Async web crawler built in Rust for an auction listing platform. Crawls and indexes auction data to bring search query response times down to under 0.7 seconds.',
           tags: ['Rust', 'Async', 'Web Crawling', 'Search Optimization'],
+        },
+        {
+          type: 'PERSONAL · BACKEND',
+          headerClass: 'header-dotnet',
+          title: 'Azure Task API',
+          desc: 'Production-style REST API in ASP.NET Core 8 with Entity Framework Core. Runs on SQLite locally and Azure SQL in the cloud, deployed to Azure App Service through a GitHub Actions pipeline. Full CRUD, layered architecture and xUnit tests.',
+          tags: ['C#', '.NET 8', 'Azure SQL', 'xUnit', 'CI/CD'],
+          link: 'https://github.com/Zubeyr19/azure-task-api',
+        },
+        {
+          type: 'PERSONAL · DATA',
+          headerClass: 'header-etl',
+          title: 'Weather ETL Pipeline',
+          desc: 'Python ETL pipeline pulling live weather from the Open-Meteo API, staging raw payloads in Azure Blob Storage and loading cleaned records into SQLite or Azure SQL. Runs once or on a schedule, with a pytest suite across every stage.',
+          tags: ['Python', 'Azure Blob', 'SQLAlchemy', 'APScheduler', 'pytest'],
+          link: 'https://github.com/Zubeyr19/etl-pipeline-demo',
+        },
+        {
+          type: 'PERSONAL · INTEGRATION',
+          headerClass: 'header-n8n',
+          title: 'Vipps MobilePay n8n Node',
+          desc: 'A community node for n8n that integrates the Vipps MobilePay ePayment API across Denmark, Norway and Finland. Create, capture, cancel and refund payments, plus a webhook trigger for payment events. Written in TypeScript.',
+          tags: ['TypeScript', 'n8n', 'Payments API', 'Webhooks'],
+          link: 'https://github.com/Zubeyr19/n8n-nodes-vipps-mobilepay',
         },
       ],
     },
@@ -372,7 +397,7 @@ const translations = {
     },
     projects: {
       label: 'Projekter',
-      sub: 'Udvalgte projekter fra praktik og bachelorprojekt.',
+      sub: 'Udvalgte arbejds- og personlige projekter.',
       items: [
         {
           type: 'BACHELORPROJEKT · BACKEND',
@@ -401,6 +426,30 @@ const translations = {
           title: 'Rust Web Crawler',
           desc: 'Asynkron web crawler bygget i Rust til en auktionslisteplatform. Crawler og indekserer auktionsdata for at bringe søgeforespørgsler ned under 0,7 sekunder.',
           tags: ['Rust', 'Async', 'Web Crawling', 'Søgeoptimering'],
+        },
+        {
+          type: 'PERSONLIGT · BACKEND',
+          headerClass: 'header-dotnet',
+          title: 'Azure Task API',
+          desc: 'Produktionsagtig REST API i ASP.NET Core 8 med Entity Framework Core. Kører på SQLite lokalt og Azure SQL i skyen, deployet til Azure App Service via en GitHub Actions-pipeline. Fuld CRUD, lagdelt arkitektur og xUnit-tests.',
+          tags: ['C#', '.NET 8', 'Azure SQL', 'xUnit', 'CI/CD'],
+          link: 'https://github.com/Zubeyr19/azure-task-api',
+        },
+        {
+          type: 'PERSONLIGT · DATA',
+          headerClass: 'header-etl',
+          title: 'Vejr-ETL-pipeline',
+          desc: "Python ETL-pipeline der henter live vejrdata fra Open-Meteo API, mellemlagrer rådata i Azure Blob Storage og indlæser rensede records i SQLite eller Azure SQL. Kører én gang eller på skema, med pytest-tests på tværs af alle trin.",
+          tags: ['Python', 'Azure Blob', 'SQLAlchemy', 'APScheduler', 'pytest'],
+          link: 'https://github.com/Zubeyr19/etl-pipeline-demo',
+        },
+        {
+          type: 'PERSONLIGT · INTEGRATION',
+          headerClass: 'header-n8n',
+          title: 'Vipps MobilePay n8n-node',
+          desc: 'En community-node til n8n der integrerer Vipps MobilePay ePayment API på tværs af Danmark, Norge og Finland. Opret, hæv, annuller og refunder betalinger, plus en webhook-trigger til betalingshændelser. Skrevet i TypeScript.',
+          tags: ['TypeScript', 'n8n', 'Payments API', 'Webhooks'],
+          link: 'https://github.com/Zubeyr19/n8n-nodes-vipps-mobilepay',
         },
       ],
     },
@@ -773,6 +822,11 @@ const t = computed(() => translations[lang.value])
 .header-ai       { background: linear-gradient(135deg, #130a1f 0%, #1e0a2e 100%); }
 .header-pipeline { background: linear-gradient(135deg, #071219 0%, #0a1e0d 100%); }
 .header-rust     { background: linear-gradient(135deg, #1a0d00 0%, #2e1500 100%); }
+.header-dotnet   { background: linear-gradient(135deg, #04121f 0%, #0a2540 100%); }
+.header-etl      { background: linear-gradient(135deg, #04161c 0%, #0a2e30 100%); }
+.header-n8n      { background: linear-gradient(135deg, #1f0410 0%, #3a0a22 100%); }
+.project-link    { display: inline-block; margin-top: 0.9rem; font-size: 0.85rem; font-weight: 600; color: var(--accent, #6ea8fe); text-decoration: none; }
+.project-link:hover { text-decoration: underline; }
 
 .project-type {
   font-size: 0.68rem;
