@@ -326,6 +326,30 @@ const translations = {
           tags: ['TypeScript', 'n8n', 'Payments API', 'Webhooks'],
           link: 'https://github.com/Zubeyr19/n8n-nodes-vipps-mobilepay',
         },
+        {
+          type: 'PERSONAL · BACKEND',
+          headerClass: 'header-webhook',
+          title: 'Webhook Inspector',
+          desc: 'Self-hostable tool for catching and inspecting incoming webhooks in real time. Captured requests are streamed to the browser over a WebSocket and can be replayed or forwarded to any URL. Ships as a single Rust binary with the web UI built in.',
+          tags: ['Rust', 'axum', 'Tokio', 'WebSocket', 'Docker'],
+          link: 'https://github.com/Zubeyr19/webhook-inspector',
+        },
+        {
+          type: 'PERSONAL · FULLSTACK',
+          headerClass: 'header-power',
+          title: 'Danish Power Price Optimizer',
+          desc: 'Shows live Danish electricity prices and recommends whether to run an appliance now or wait for a cheaper hour. An ASP.NET Core API averages 15-minute day-ahead prices from Energi Data Service into hourly prices and caches them, with a Vue frontend on top.',
+          tags: ['C#', '.NET 8', 'Vue 3', 'REST API', 'xUnit'],
+          link: 'https://github.com/Zubeyr19/dk-power-price-optimizer',
+        },
+        {
+          type: 'PERSONAL · AI',
+          headerClass: 'header-cv',
+          title: 'AI CV Tailor',
+          desc: 'Compares a job posting with a CV, shows which requirements are covered and where the gaps are, and drafts a cover letter in Danish or English. FastAPI backend with LangChain and a Nuxt frontend. Runs offline with a built-in mock model.',
+          tags: ['Python', 'FastAPI', 'LangChain', 'Nuxt 3', 'pytest'],
+          link: 'https://github.com/Zubeyr19/ai-cv-tailor',
+        },
       ],
     },
     skills: {
@@ -535,6 +559,30 @@ const translations = {
           desc: 'En community-node til n8n der integrerer Vipps MobilePay ePayment API på tværs af Danmark, Norge og Finland. Opret, hæv, annuller og refunder betalinger, plus en webhook-trigger til betalingshændelser. Skrevet i TypeScript.',
           tags: ['TypeScript', 'n8n', 'Payments API', 'Webhooks'],
           link: 'https://github.com/Zubeyr19/n8n-nodes-vipps-mobilepay',
+        },
+        {
+          type: 'PERSONLIGT · BACKEND',
+          headerClass: 'header-webhook',
+          title: 'Webhook Inspector',
+          desc: 'Værktøj til selv at hoste, som opfanger og viser indgående webhooks i realtid. Requests streames til browseren over en WebSocket og kan gensendes eller videresendes til en valgfri URL. Leveres som én Rust-binær med indbygget webinterface.',
+          tags: ['Rust', 'axum', 'Tokio', 'WebSocket', 'Docker'],
+          link: 'https://github.com/Zubeyr19/webhook-inspector',
+        },
+        {
+          type: 'PERSONLIGT · FULLSTACK',
+          headerClass: 'header-power',
+          title: 'Dansk elprisoptimering',
+          desc: 'Viser aktuelle danske elpriser og anbefaler, om et apparat skal startes nu eller vente på en billigere time. Et ASP.NET Core API omregner 15-minutters day-ahead-priser fra Energi Data Service til timepriser og cacher dem, med en Vue-frontend ovenpå.',
+          tags: ['C#', '.NET 8', 'Vue 3', 'REST API', 'xUnit'],
+          link: 'https://github.com/Zubeyr19/dk-power-price-optimizer',
+        },
+        {
+          type: 'PERSONLIGT · AI',
+          headerClass: 'header-cv',
+          title: 'AI CV Tailor',
+          desc: 'Sammenligner et jobopslag med et CV, viser hvilke krav der er dækket, og hvor der er huller, og skriver et udkast til en ansøgning på dansk eller engelsk. FastAPI-backend med LangChain og en Nuxt-frontend. Kører offline med en indbygget mock-model.',
+          tags: ['Python', 'FastAPI', 'LangChain', 'Nuxt 3', 'pytest'],
+          link: 'https://github.com/Zubeyr19/ai-cv-tailor',
         },
       ],
     },
@@ -921,6 +969,9 @@ const t = computed(() => translations[lang.value])
 .header-dotnet   { background: linear-gradient(135deg, #04121f 0%, #0a2540 100%); }
 .header-etl      { background: linear-gradient(135deg, #04161c 0%, #0a2e30 100%); }
 .header-n8n      { background: linear-gradient(135deg, #1f0410 0%, #3a0a22 100%); }
+.header-webhook  { background: linear-gradient(135deg, #1a0d00 0%, #33200a 100%); }
+.header-power    { background: linear-gradient(135deg, #171503 0%, #2e2a08 100%); }
+.header-cv       { background: linear-gradient(135deg, #0a0a1f 0%, #14143a 100%); }
 .project-link    { display: inline-block; margin-top: 0.9rem; font-size: 0.85rem; font-weight: 600; color: var(--accent, #6ea8fe); text-decoration: none; }
 .project-link:hover { text-decoration: underline; }
 
