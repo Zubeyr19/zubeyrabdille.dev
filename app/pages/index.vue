@@ -306,8 +306,8 @@ const translations = {
           type: 'PERSONAL · BACKEND',
           headerClass: 'header-dotnet',
           title: 'Azure Task API',
-          desc: 'Production-style REST API in ASP.NET Core 8 with Entity Framework Core. Runs on SQLite locally and Azure SQL in the cloud, deployed to Azure App Service through a GitHub Actions pipeline. Full CRUD, layered architecture and xUnit tests.',
-          tags: ['C#', '.NET 8', 'Azure SQL', 'xUnit', 'CI/CD'],
+          desc: 'Production-style REST API in ASP.NET Core 8 with Entity Framework Core. Runs on SQLite by default and supports SQL Server and Azure SQL through the connection string. Full CRUD, layered architecture and xUnit tests, built and tested on every push with GitHub Actions.',
+          tags: ['C#', '.NET 8', 'EF Core', 'xUnit', 'GitHub Actions'],
           link: 'https://github.com/Zubeyr19/azure-task-api',
         },
         {
@@ -516,8 +516,8 @@ const translations = {
           type: 'PERSONLIGT · BACKEND',
           headerClass: 'header-dotnet',
           title: 'Azure Task API',
-          desc: 'Produktionsagtig REST API i ASP.NET Core 8 med Entity Framework Core. Kører på SQLite lokalt og Azure SQL i skyen, deployet til Azure App Service via en GitHub Actions-pipeline. Fuld CRUD, lagdelt arkitektur og xUnit-tests.',
-          tags: ['C#', '.NET 8', 'Azure SQL', 'xUnit', 'CI/CD'],
+          desc: 'Produktionsagtig REST API i ASP.NET Core 8 med Entity Framework Core. Kører som standard på SQLite og understøtter SQL Server og Azure SQL via connection string. Fuld CRUD, lagdelt arkitektur og xUnit-tests, som bygges og køres ved hvert push med GitHub Actions.',
+          tags: ['C#', '.NET 8', 'EF Core', 'xUnit', 'GitHub Actions'],
           link: 'https://github.com/Zubeyr19/azure-task-api',
         },
         {
