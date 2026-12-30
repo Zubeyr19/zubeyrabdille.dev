@@ -115,12 +115,12 @@
       <div class="container">
         <p class="section-label">{{ t.education.label }}</p>
         <div class="edu-list">
-          <div class="edu-card">
+          <div v-for="edu in t.education.items" :key="edu.degree" class="edu-card">
             <div class="edu-left">
-              <h3>{{ t.education.degree }}</h3>
-              <p class="edu-school">{{ t.education.school }}</p>
+              <h3>{{ edu.degree }}</h3>
+              <p class="edu-school">{{ edu.school }}</p>
             </div>
-            <span class="edu-dates">{{ t.education.dates }}</span>
+            <span class="edu-dates">{{ edu.dates }}</span>
           </div>
         </div>
       </div>
@@ -210,6 +210,25 @@ const translations = {
           tags: ['PHP', 'Laravel', 'Python', 'LangChain', 'Vue.js', 'TypeScript', 'AWS S3'],
         },
         {
+          role: 'Warehouse Worker',
+          company: 'FedEx',
+          meta: '2020 – 2026 · Kolding, Denmark · Logistics',
+          date: '2020 — 2026',
+          location: 'Kolding, Denmark',
+          industry: 'Logistics',
+          accentColor: '#7c4dff',
+          dotColor: '#7c4dff',
+          badge: null,
+          logo: null,
+          logoChar: 'F',
+          logoClass: 'logo-f',
+          bullets: [
+            'Six years in the same job, most of them alongside my studies at SDU.',
+            'Taught me responsibility, reliability and delivering under deadlines, however busy it gets.',
+          ],
+          tags: ['Reliability', 'Teamwork', 'Deadlines'],
+        },
+        {
           role: 'Web Developer',
           company: 'Somalisk Studenterorganisation (SSO)',
           meta: '2023 – 2024 · Odense, Denmark · Student Organisation',
@@ -229,6 +248,25 @@ const translations = {
             'Deployed and managed applications on Azure using C# on the backend.',
           ],
           tags: ['C#', 'Azure', 'JavaScript', 'HTML / CSS', 'Web Development'],
+        },
+        {
+          role: 'Cashier',
+          company: 'Aldi',
+          meta: '2017 – 2018 · Kolding, Denmark · Retail',
+          date: '2017 — 2018',
+          location: 'Kolding, Denmark',
+          industry: 'Retail',
+          accentColor: '#38bdf8',
+          dotColor: '#38bdf8',
+          badge: null,
+          logo: null,
+          logoChar: 'A',
+          logoClass: 'logo-a',
+          bullets: [
+            'Customer service and checkout in a busy retail store.',
+            'Early experience with responsibility, teamwork and keeping a cool head during busy periods.',
+          ],
+          tags: ['Customer service', 'Retail', 'Teamwork'],
         },
       ],
     },
@@ -303,9 +341,18 @@ const translations = {
     },
     education: {
       label: 'Education',
-      degree: 'BEng Software Technology',
-      school: 'University of Southern Denmark (SDU)',
-      dates: '2022 – 2026 · Odense',
+      items: [
+        {
+          degree: 'MSc in Software Engineering',
+          school: 'University of Southern Denmark (SDU)',
+          dates: '2026 – Present · Odense',
+        },
+        {
+          degree: 'BEng Software Technology',
+          school: 'University of Southern Denmark (SDU)',
+          dates: '2022 – 2026 · Odense',
+        },
+      ],
     },
     contact: {
       heading: 'Get in touch',
@@ -340,7 +387,7 @@ const translations = {
           location: 'Odense, Danmark',
           industry: 'Startup · Kundesoftware',
           accentColor: '#f59e0b',
-          dotColor: '#22c55e',
+          dotColor: '#f59e0b',
           badge: 'Nuværende',
           logo: '/buildsom-logo.png',
           logoChar: 'B',
@@ -373,6 +420,25 @@ const translations = {
           tags: ['PHP', 'Laravel', 'Python', 'LangChain', 'Vue.js', 'TypeScript', 'AWS S3'],
         },
         {
+          role: 'Lagermedarbejder',
+          company: 'FedEx',
+          meta: '2020 – 2026 · Kolding, Danmark · Logistik',
+          date: '2020 — 2026',
+          location: 'Kolding, Danmark',
+          industry: 'Logistik',
+          accentColor: '#7c4dff',
+          dotColor: '#7c4dff',
+          badge: null,
+          logo: null,
+          logoChar: 'F',
+          logoClass: 'logo-f',
+          bullets: [
+            'Seks år i samme job, de fleste af dem ved siden af studiet på SDU.',
+            'Har lært mig ansvar, pålidelighed og at levere under deadlines, uanset hvor travlt det bliver.',
+          ],
+          tags: ['Pålidelighed', 'Samarbejde', 'Deadlines'],
+        },
+        {
           role: 'Webudvikler',
           company: 'Somalisk Studenterorganisation (SSO)',
           meta: '2023 – 2024 · Odense, Danmark · Studenterorganisation',
@@ -392,6 +458,25 @@ const translations = {
             'Deployerede og administrerede applikationer på Azure med C# på backend.',
           ],
           tags: ['C#', 'Azure', 'JavaScript', 'HTML / CSS', 'Webudvikling'],
+        },
+        {
+          role: 'Kassemedarbejder',
+          company: 'Aldi',
+          meta: '2017 – 2018 · Kolding, Danmark · Detail',
+          date: '2017 — 2018',
+          location: 'Kolding, Danmark',
+          industry: 'Detail',
+          accentColor: '#38bdf8',
+          dotColor: '#38bdf8',
+          badge: null,
+          logo: null,
+          logoChar: 'A',
+          logoClass: 'logo-a',
+          bullets: [
+            'Kundebetjening og kasseekspedition i en travl detailbutik.',
+            'Tidlig erfaring med ansvar, samarbejde og at holde hovedet koldt i travle perioder.',
+          ],
+          tags: ['Kundeservice', 'Detail', 'Samarbejde'],
         },
       ],
     },
@@ -466,9 +551,18 @@ const translations = {
     },
     education: {
       label: 'Uddannelse',
-      degree: 'Diplomingeniør – Software Teknologi',
-      school: 'Syddansk Universitet (SDU)',
-      dates: '2022 – 2026 · Odense',
+      items: [
+        {
+          degree: 'Civilingeniør i Software (kandidat)',
+          school: 'Syddansk Universitet (SDU)',
+          dates: '2026 – Nu · Odense',
+        },
+        {
+          degree: 'Diplomingeniør – Software Teknologi',
+          school: 'Syddansk Universitet (SDU)',
+          dates: '2022 – 2026 · Odense',
+        },
+      ],
     },
     contact: {
       heading: 'Tag fat i mig',
@@ -702,6 +796,8 @@ const t = computed(() => translations[lang.value])
 .logo-b { background: rgba(74, 222, 128, 0.08); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.2); }
 .logo-v { background: rgba(45, 63, 94, 0.12); color: #2d3f5e; border: 1px solid rgba(45, 63, 94, 0.3); }
 .logo-s { background: rgba(251, 146, 60, 0.08); color: #fb923c; border: 1px solid rgba(251, 146, 60, 0.2); }
+.logo-f { background: rgba(124, 77, 255, 0.10); color: #a78bfa; border: 1px solid rgba(124, 77, 255, 0.3); }
+.logo-a { background: rgba(0, 156, 218, 0.10); color: #38bdf8; border: 1px solid rgba(0, 156, 218, 0.3); }
 
 .exp-logo-img {
   width: 80px;
